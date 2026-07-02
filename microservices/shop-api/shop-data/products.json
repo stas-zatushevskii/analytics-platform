@@ -1,0 +1,3702 @@
+[
+  {
+    "product_id": "prod_0001",
+    "name": "Golden Crunch Cereal",
+    "description": "Golden Crunch Cereal with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.21,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 376,
+      "reserved": 43
+    },
+    "sku": "SKU-00001",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0001.jpg",
+        "alt": "Golden Crunch Cereal"
+      }
+    ],
+    "specifications": {
+      "weight": "808g",
+      "dimensions": "26x7x8 cm",
+      "shelf_life": "314 days",
+      "calories": "241 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922211Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0002",
+    "name": "BlueBerryCo Dream Muffin",
+    "description": "BlueBerryCo Dream Muffin with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 10.2,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 473,
+      "reserved": 26
+    },
+    "sku": "SKU-00002",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0002.jpg",
+        "alt": "BlueBerryCo Dream Muffin"
+      }
+    ],
+    "specifications": {
+      "weight": "308g",
+      "dimensions": "10x24x2 cm",
+      "shelf_life": "357 days",
+      "calories": "730 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922232Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0003",
+    "name": "Oceanix Salt Chips",
+    "description": "Oceanix Salt Chips with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.57,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 451,
+      "reserved": 33
+    },
+    "sku": "SKU-00003",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0003.jpg",
+        "alt": "Oceanix Salt Chips"
+      }
+    ],
+    "specifications": {
+      "weight": "436g",
+      "dimensions": "11x9x15 cm",
+      "shelf_life": "22 days",
+      "calories": "484 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922244Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0004",
+    "name": "SunnyFoods Valley Juice",
+    "description": "SunnyFoods Valley Juice with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 7.99,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 292,
+      "reserved": 47
+    },
+    "sku": "SKU-00004",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0004.jpg",
+        "alt": "SunnyFoods Valley Juice"
+      }
+    ],
+    "specifications": {
+      "weight": "108g",
+      "dimensions": "20x8x2 cm",
+      "shelf_life": "52 days",
+      "calories": "672 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922254Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0005",
+    "name": "FarmHouse Ice Cream",
+    "description": "FarmHouse Ice Cream with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 9.36,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 37,
+      "reserved": 43
+    },
+    "sku": "SKU-00005",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0005.jpg",
+        "alt": "FarmHouse Ice Cream"
+      }
+    ],
+    "specifications": {
+      "weight": "230g",
+      "dimensions": "8x30x14 cm",
+      "shelf_life": "163 days",
+      "calories": "535 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922262Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0006",
+    "name": "NatureJoy Maple Syrup",
+    "description": "NatureJoy Maple Syrup with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.59,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 154,
+      "reserved": 32
+    },
+    "sku": "SKU-00006",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0006.jpg",
+        "alt": "NatureJoy Maple Syrup"
+      }
+    ],
+    "specifications": {
+      "weight": "50g",
+      "dimensions": "24x20x10 cm",
+      "shelf_life": "330 days",
+      "calories": "135 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922272Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0007",
+    "name": "UrbanTaste Spice Sauce",
+    "description": "UrbanTaste Spice Sauce with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 17.84,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 270,
+      "reserved": 29
+    },
+    "sku": "SKU-00007",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0007.jpg",
+        "alt": "UrbanTaste Spice Sauce"
+      }
+    ],
+    "specifications": {
+      "weight": "590g",
+      "dimensions": "19x27x2 cm",
+      "shelf_life": "63 days",
+      "calories": "368 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922281Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0008",
+    "name": "FreshField Cocoa Spread",
+    "description": "FreshField Cocoa Spread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.1,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 431,
+      "reserved": 27
+    },
+    "sku": "SKU-00008",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0008.jpg",
+        "alt": "FreshField Cocoa Spread"
+      }
+    ],
+    "specifications": {
+      "weight": "879g",
+      "dimensions": "22x18x9 cm",
+      "shelf_life": "19 days",
+      "calories": "677 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922289Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0009",
+    "name": "DreamBake Spark Soda",
+    "description": "DreamBake Spark Soda with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.98,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 355,
+      "reserved": 15
+    },
+    "sku": "SKU-00009",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0009.jpg",
+        "alt": "DreamBake Spark Soda"
+      }
+    ],
+    "specifications": {
+      "weight": "916g",
+      "dimensions": "23x14x2 cm",
+      "shelf_life": "28 days",
+      "calories": "484 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922297Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0010",
+    "name": "Alpine Grain Bread",
+    "description": "Alpine Grain Bread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 23.04,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 48,
+      "reserved": 11
+    },
+    "sku": "SKU-00010",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0010.jpg",
+        "alt": "Alpine Grain Bread"
+      }
+    ],
+    "specifications": {
+      "weight": "187g",
+      "dimensions": "12x27x9 cm",
+      "shelf_life": "195 days",
+      "calories": "237 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922306Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0011",
+    "name": "Golden Glow Tea",
+    "description": "Golden Glow Tea with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.11,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 451,
+      "reserved": 1
+    },
+    "sku": "SKU-00011",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0011.jpg",
+        "alt": "Golden Glow Tea"
+      }
+    ],
+    "specifications": {
+      "weight": "125g",
+      "dimensions": "13x28x15 cm",
+      "shelf_life": "87 days",
+      "calories": "269 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922315Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0012",
+    "name": "BlueBerryCo Berry Jam",
+    "description": "BlueBerryCo Berry Jam with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 8.64,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 439,
+      "reserved": 18
+    },
+    "sku": "SKU-00012",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0012.jpg",
+        "alt": "BlueBerryCo Berry Jam"
+      }
+    ],
+    "specifications": {
+      "weight": "746g",
+      "dimensions": "7x9x7 cm",
+      "shelf_life": "114 days",
+      "calories": "117 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922333Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0013",
+    "name": "Oceanix Spring Water",
+    "description": "Oceanix Spring Water with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.5,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 480,
+      "reserved": 43
+    },
+    "sku": "SKU-00013",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0013.jpg",
+        "alt": "Oceanix Spring Water"
+      }
+    ],
+    "specifications": {
+      "weight": "930g",
+      "dimensions": "13x28x7 cm",
+      "shelf_life": "153 days",
+      "calories": "232 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922341Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0014",
+    "name": "SunnyFoods Honey Granola",
+    "description": "SunnyFoods Honey Granola with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.96,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 282,
+      "reserved": 27
+    },
+    "sku": "SKU-00014",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0014.jpg",
+        "alt": "SunnyFoods Honey Granola"
+      }
+    ],
+    "specifications": {
+      "weight": "337g",
+      "dimensions": "26x27x4 cm",
+      "shelf_life": "123 days",
+      "calories": "712 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922349Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0015",
+    "name": "FarmHouse Roast Coffee",
+    "description": "FarmHouse Roast Coffee with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 17.53,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 392,
+      "reserved": 3
+    },
+    "sku": "SKU-00015",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0015.jpg",
+        "alt": "FarmHouse Roast Coffee"
+      }
+    ],
+    "specifications": {
+      "weight": "613g",
+      "dimensions": "20x10x9 cm",
+      "shelf_life": "287 days",
+      "calories": "249 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922357Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0016",
+    "name": "NatureJoy Sweet Cookies",
+    "description": "NatureJoy Sweet Cookies with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.98,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 239,
+      "reserved": 35
+    },
+    "sku": "SKU-00016",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0016.jpg",
+        "alt": "NatureJoy Sweet Cookies"
+      }
+    ],
+    "specifications": {
+      "weight": "398g",
+      "dimensions": "10x9x5 cm",
+      "shelf_life": "341 days",
+      "calories": "571 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922365Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0017",
+    "name": "UrbanTaste Tropical Smoothie",
+    "description": "UrbanTaste Tropical Smoothie with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.23,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 170,
+      "reserved": 11
+    },
+    "sku": "SKU-00017",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0017.jpg",
+        "alt": "UrbanTaste Tropical Smoothie"
+      }
+    ],
+    "specifications": {
+      "weight": "524g",
+      "dimensions": "20x21x15 cm",
+      "shelf_life": "260 days",
+      "calories": "213 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922377Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0018",
+    "name": "FreshField Farm Loaf",
+    "description": "FreshField Farm Loaf with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 21.58,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 258,
+      "reserved": 48
+    },
+    "sku": "SKU-00018",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0018.jpg",
+        "alt": "FreshField Farm Loaf"
+      }
+    ],
+    "specifications": {
+      "weight": "855g",
+      "dimensions": "6x7x7 cm",
+      "shelf_life": "282 days",
+      "calories": "328 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922384Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0019",
+    "name": "DreamBake Cocoa Bar",
+    "description": "DreamBake Cocoa Bar with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 18.75,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 80,
+      "reserved": 38
+    },
+    "sku": "SKU-00019",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0019.jpg",
+        "alt": "DreamBake Cocoa Bar"
+      }
+    ],
+    "specifications": {
+      "weight": "503g",
+      "dimensions": "14x16x12 cm",
+      "shelf_life": "252 days",
+      "calories": "784 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922393Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0020",
+    "name": "Alpine Breeze Yogurt",
+    "description": "Alpine Breeze Yogurt with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 15.99,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 305,
+      "reserved": 0
+    },
+    "sku": "SKU-00020",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0020.jpg",
+        "alt": "Alpine Breeze Yogurt"
+      }
+    ],
+    "specifications": {
+      "weight": "434g",
+      "dimensions": "23x20x2 cm",
+      "shelf_life": "318 days",
+      "calories": "299 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922401Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0021",
+    "name": "Golden Crunch Cereal",
+    "description": "Golden Crunch Cereal with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.77,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 80,
+      "reserved": 15
+    },
+    "sku": "SKU-00021",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0021.jpg",
+        "alt": "Golden Crunch Cereal"
+      }
+    ],
+    "specifications": {
+      "weight": "490g",
+      "dimensions": "12x30x14 cm",
+      "shelf_life": "56 days",
+      "calories": "531 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922409Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0022",
+    "name": "BlueBerryCo Dream Muffin",
+    "description": "BlueBerryCo Dream Muffin with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.89,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 490,
+      "reserved": 14
+    },
+    "sku": "SKU-00022",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0022.jpg",
+        "alt": "BlueBerryCo Dream Muffin"
+      }
+    ],
+    "specifications": {
+      "weight": "871g",
+      "dimensions": "8x13x8 cm",
+      "shelf_life": "248 days",
+      "calories": "228 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922417Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0023",
+    "name": "Oceanix Salt Chips",
+    "description": "Oceanix Salt Chips with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 14.86,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 324,
+      "reserved": 27
+    },
+    "sku": "SKU-00023",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0023.jpg",
+        "alt": "Oceanix Salt Chips"
+      }
+    ],
+    "specifications": {
+      "weight": "428g",
+      "dimensions": "11x25x12 cm",
+      "shelf_life": "239 days",
+      "calories": "623 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922425Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0024",
+    "name": "SunnyFoods Valley Juice",
+    "description": "SunnyFoods Valley Juice with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 8.59,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 390,
+      "reserved": 32
+    },
+    "sku": "SKU-00024",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0024.jpg",
+        "alt": "SunnyFoods Valley Juice"
+      }
+    ],
+    "specifications": {
+      "weight": "541g",
+      "dimensions": "23x14x5 cm",
+      "shelf_life": "219 days",
+      "calories": "674 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922433Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0025",
+    "name": "FarmHouse Ice Cream",
+    "description": "FarmHouse Ice Cream with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 4.51,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 213,
+      "reserved": 14
+    },
+    "sku": "SKU-00025",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0025.jpg",
+        "alt": "FarmHouse Ice Cream"
+      }
+    ],
+    "specifications": {
+      "weight": "649g",
+      "dimensions": "17x15x11 cm",
+      "shelf_life": "5 days",
+      "calories": "373 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922440Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0026",
+    "name": "NatureJoy Maple Syrup",
+    "description": "NatureJoy Maple Syrup with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.73,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 260,
+      "reserved": 48
+    },
+    "sku": "SKU-00026",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0026.jpg",
+        "alt": "NatureJoy Maple Syrup"
+      }
+    ],
+    "specifications": {
+      "weight": "460g",
+      "dimensions": "16x9x3 cm",
+      "shelf_life": "193 days",
+      "calories": "723 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922448Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0027",
+    "name": "UrbanTaste Spice Sauce",
+    "description": "UrbanTaste Spice Sauce with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 22.91,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 255,
+      "reserved": 3
+    },
+    "sku": "SKU-00027",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0027.jpg",
+        "alt": "UrbanTaste Spice Sauce"
+      }
+    ],
+    "specifications": {
+      "weight": "195g",
+      "dimensions": "26x29x5 cm",
+      "shelf_life": "186 days",
+      "calories": "430 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922456Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0028",
+    "name": "FreshField Cocoa Spread",
+    "description": "FreshField Cocoa Spread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 8.19,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 381,
+      "reserved": 2
+    },
+    "sku": "SKU-00028",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0028.jpg",
+        "alt": "FreshField Cocoa Spread"
+      }
+    ],
+    "specifications": {
+      "weight": "163g",
+      "dimensions": "8x15x13 cm",
+      "shelf_life": "12 days",
+      "calories": "363 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922463Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0029",
+    "name": "DreamBake Spark Soda",
+    "description": "DreamBake Spark Soda with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.98,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 424,
+      "reserved": 23
+    },
+    "sku": "SKU-00029",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0029.jpg",
+        "alt": "DreamBake Spark Soda"
+      }
+    ],
+    "specifications": {
+      "weight": "98g",
+      "dimensions": "15x26x13 cm",
+      "shelf_life": "46 days",
+      "calories": "271 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922469Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0030",
+    "name": "Alpine Grain Bread",
+    "description": "Alpine Grain Bread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 18.05,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 287,
+      "reserved": 6
+    },
+    "sku": "SKU-00030",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0030.jpg",
+        "alt": "Alpine Grain Bread"
+      }
+    ],
+    "specifications": {
+      "weight": "594g",
+      "dimensions": "15x12x5 cm",
+      "shelf_life": "281 days",
+      "calories": "376 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922477Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0031",
+    "name": "Golden Glow Tea",
+    "description": "Golden Glow Tea with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 22.43,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 220,
+      "reserved": 33
+    },
+    "sku": "SKU-00031",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0031.jpg",
+        "alt": "Golden Glow Tea"
+      }
+    ],
+    "specifications": {
+      "weight": "130g",
+      "dimensions": "19x27x2 cm",
+      "shelf_life": "8 days",
+      "calories": "590 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922485Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0032",
+    "name": "BlueBerryCo Berry Jam",
+    "description": "BlueBerryCo Berry Jam with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 20.13,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 287,
+      "reserved": 6
+    },
+    "sku": "SKU-00032",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0032.jpg",
+        "alt": "BlueBerryCo Berry Jam"
+      }
+    ],
+    "specifications": {
+      "weight": "688g",
+      "dimensions": "22x29x4 cm",
+      "shelf_life": "330 days",
+      "calories": "528 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922491Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0033",
+    "name": "Oceanix Spring Water",
+    "description": "Oceanix Spring Water with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 1.56,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 429,
+      "reserved": 0
+    },
+    "sku": "SKU-00033",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0033.jpg",
+        "alt": "Oceanix Spring Water"
+      }
+    ],
+    "specifications": {
+      "weight": "452g",
+      "dimensions": "22x21x7 cm",
+      "shelf_life": "17 days",
+      "calories": "380 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922498Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0034",
+    "name": "SunnyFoods Honey Granola",
+    "description": "SunnyFoods Honey Granola with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.07,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 285,
+      "reserved": 9
+    },
+    "sku": "SKU-00034",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0034.jpg",
+        "alt": "SunnyFoods Honey Granola"
+      }
+    ],
+    "specifications": {
+      "weight": "869g",
+      "dimensions": "28x20x8 cm",
+      "shelf_life": "41 days",
+      "calories": "346 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922505Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0035",
+    "name": "FarmHouse Roast Coffee",
+    "description": "FarmHouse Roast Coffee with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 8.24,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 183,
+      "reserved": 29
+    },
+    "sku": "SKU-00035",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0035.jpg",
+        "alt": "FarmHouse Roast Coffee"
+      }
+    ],
+    "specifications": {
+      "weight": "487g",
+      "dimensions": "12x6x2 cm",
+      "shelf_life": "224 days",
+      "calories": "800 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922512Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0036",
+    "name": "NatureJoy Sweet Cookies",
+    "description": "NatureJoy Sweet Cookies with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 7.96,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 187,
+      "reserved": 15
+    },
+    "sku": "SKU-00036",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0036.jpg",
+        "alt": "NatureJoy Sweet Cookies"
+      }
+    ],
+    "specifications": {
+      "weight": "527g",
+      "dimensions": "8x18x5 cm",
+      "shelf_life": "216 days",
+      "calories": "652 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922520Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0037",
+    "name": "UrbanTaste Tropical Smoothie",
+    "description": "UrbanTaste Tropical Smoothie with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 9.3,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 93,
+      "reserved": 3
+    },
+    "sku": "SKU-00037",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0037.jpg",
+        "alt": "UrbanTaste Tropical Smoothie"
+      }
+    ],
+    "specifications": {
+      "weight": "777g",
+      "dimensions": "23x30x4 cm",
+      "shelf_life": "223 days",
+      "calories": "657 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922528Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0038",
+    "name": "FreshField Farm Loaf",
+    "description": "FreshField Farm Loaf with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.08,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 146,
+      "reserved": 40
+    },
+    "sku": "SKU-00038",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0038.jpg",
+        "alt": "FreshField Farm Loaf"
+      }
+    ],
+    "specifications": {
+      "weight": "790g",
+      "dimensions": "27x15x3 cm",
+      "shelf_life": "350 days",
+      "calories": "787 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922534Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0039",
+    "name": "DreamBake Cocoa Bar",
+    "description": "DreamBake Cocoa Bar with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.69,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 244,
+      "reserved": 33
+    },
+    "sku": "SKU-00039",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0039.jpg",
+        "alt": "DreamBake Cocoa Bar"
+      }
+    ],
+    "specifications": {
+      "weight": "481g",
+      "dimensions": "8x30x15 cm",
+      "shelf_life": "38 days",
+      "calories": "422 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922542Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0040",
+    "name": "Alpine Breeze Yogurt",
+    "description": "Alpine Breeze Yogurt with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 8.52,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 104,
+      "reserved": 34
+    },
+    "sku": "SKU-00040",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0040.jpg",
+        "alt": "Alpine Breeze Yogurt"
+      }
+    ],
+    "specifications": {
+      "weight": "901g",
+      "dimensions": "16x14x10 cm",
+      "shelf_life": "207 days",
+      "calories": "750 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922548Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0041",
+    "name": "Golden Crunch Cereal",
+    "description": "Golden Crunch Cereal with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 24.72,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 441,
+      "reserved": 11
+    },
+    "sku": "SKU-00041",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0041.jpg",
+        "alt": "Golden Crunch Cereal"
+      }
+    ],
+    "specifications": {
+      "weight": "471g",
+      "dimensions": "13x12x14 cm",
+      "shelf_life": "117 days",
+      "calories": "173 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922556Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0042",
+    "name": "BlueBerryCo Dream Muffin",
+    "description": "BlueBerryCo Dream Muffin with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 23.43,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 46,
+      "reserved": 30
+    },
+    "sku": "SKU-00042",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0042.jpg",
+        "alt": "BlueBerryCo Dream Muffin"
+      }
+    ],
+    "specifications": {
+      "weight": "624g",
+      "dimensions": "28x30x8 cm",
+      "shelf_life": "49 days",
+      "calories": "694 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922564Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0043",
+    "name": "Oceanix Salt Chips",
+    "description": "Oceanix Salt Chips with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 11.87,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 296,
+      "reserved": 42
+    },
+    "sku": "SKU-00043",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0043.jpg",
+        "alt": "Oceanix Salt Chips"
+      }
+    ],
+    "specifications": {
+      "weight": "962g",
+      "dimensions": "15x15x3 cm",
+      "shelf_life": "139 days",
+      "calories": "457 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922570Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0044",
+    "name": "SunnyFoods Valley Juice",
+    "description": "SunnyFoods Valley Juice with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 3.6,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 475,
+      "reserved": 1
+    },
+    "sku": "SKU-00044",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0044.jpg",
+        "alt": "SunnyFoods Valley Juice"
+      }
+    ],
+    "specifications": {
+      "weight": "490g",
+      "dimensions": "11x17x15 cm",
+      "shelf_life": "338 days",
+      "calories": "511 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922577Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0045",
+    "name": "FarmHouse Ice Cream",
+    "description": "FarmHouse Ice Cream with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 24.23,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 307,
+      "reserved": 10
+    },
+    "sku": "SKU-00045",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0045.jpg",
+        "alt": "FarmHouse Ice Cream"
+      }
+    ],
+    "specifications": {
+      "weight": "124g",
+      "dimensions": "14x24x2 cm",
+      "shelf_life": "305 days",
+      "calories": "341 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922584Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0046",
+    "name": "NatureJoy Maple Syrup",
+    "description": "NatureJoy Maple Syrup with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 11.59,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 203,
+      "reserved": 27
+    },
+    "sku": "SKU-00046",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0046.jpg",
+        "alt": "NatureJoy Maple Syrup"
+      }
+    ],
+    "specifications": {
+      "weight": "892g",
+      "dimensions": "9x23x13 cm",
+      "shelf_life": "77 days",
+      "calories": "708 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922591Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0047",
+    "name": "UrbanTaste Spice Sauce",
+    "description": "UrbanTaste Spice Sauce with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 23.32,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 251,
+      "reserved": 34
+    },
+    "sku": "SKU-00047",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0047.jpg",
+        "alt": "UrbanTaste Spice Sauce"
+      }
+    ],
+    "specifications": {
+      "weight": "961g",
+      "dimensions": "11x11x14 cm",
+      "shelf_life": "45 days",
+      "calories": "678 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922598Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0048",
+    "name": "FreshField Cocoa Spread",
+    "description": "FreshField Cocoa Spread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 10.05,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 194,
+      "reserved": 29
+    },
+    "sku": "SKU-00048",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0048.jpg",
+        "alt": "FreshField Cocoa Spread"
+      }
+    ],
+    "specifications": {
+      "weight": "614g",
+      "dimensions": "21x22x7 cm",
+      "shelf_life": "95 days",
+      "calories": "455 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922605Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0049",
+    "name": "DreamBake Spark Soda",
+    "description": "DreamBake Spark Soda with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 20.44,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 57,
+      "reserved": 33
+    },
+    "sku": "SKU-00049",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0049.jpg",
+        "alt": "DreamBake Spark Soda"
+      }
+    ],
+    "specifications": {
+      "weight": "61g",
+      "dimensions": "20x30x13 cm",
+      "shelf_life": "191 days",
+      "calories": "702 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922611Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0050",
+    "name": "Alpine Grain Bread",
+    "description": "Alpine Grain Bread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.31,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 36,
+      "reserved": 9
+    },
+    "sku": "SKU-00050",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0050.jpg",
+        "alt": "Alpine Grain Bread"
+      }
+    ],
+    "specifications": {
+      "weight": "550g",
+      "dimensions": "21x5x3 cm",
+      "shelf_life": "210 days",
+      "calories": "645 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922618Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0051",
+    "name": "Golden Glow Tea",
+    "description": "Golden Glow Tea with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.52,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 398,
+      "reserved": 8
+    },
+    "sku": "SKU-00051",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0051.jpg",
+        "alt": "Golden Glow Tea"
+      }
+    ],
+    "specifications": {
+      "weight": "927g",
+      "dimensions": "30x8x14 cm",
+      "shelf_life": "207 days",
+      "calories": "436 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922626Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0052",
+    "name": "BlueBerryCo Berry Jam",
+    "description": "BlueBerryCo Berry Jam with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 18.07,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 323,
+      "reserved": 34
+    },
+    "sku": "SKU-00052",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0052.jpg",
+        "alt": "BlueBerryCo Berry Jam"
+      }
+    ],
+    "specifications": {
+      "weight": "708g",
+      "dimensions": "18x24x10 cm",
+      "shelf_life": "322 days",
+      "calories": "383 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922634Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0053",
+    "name": "Oceanix Spring Water",
+    "description": "Oceanix Spring Water with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 17.55,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 22,
+      "reserved": 30
+    },
+    "sku": "SKU-00053",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0053.jpg",
+        "alt": "Oceanix Spring Water"
+      }
+    ],
+    "specifications": {
+      "weight": "666g",
+      "dimensions": "26x13x6 cm",
+      "shelf_life": "132 days",
+      "calories": "551 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922642Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0054",
+    "name": "SunnyFoods Honey Granola",
+    "description": "SunnyFoods Honey Granola with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 3.8,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 39,
+      "reserved": 0
+    },
+    "sku": "SKU-00054",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0054.jpg",
+        "alt": "SunnyFoods Honey Granola"
+      }
+    ],
+    "specifications": {
+      "weight": "374g",
+      "dimensions": "25x10x4 cm",
+      "shelf_life": "125 days",
+      "calories": "686 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922666Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0055",
+    "name": "FarmHouse Roast Coffee",
+    "description": "FarmHouse Roast Coffee with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 8.4,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 443,
+      "reserved": 40
+    },
+    "sku": "SKU-00055",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0055.jpg",
+        "alt": "FarmHouse Roast Coffee"
+      }
+    ],
+    "specifications": {
+      "weight": "370g",
+      "dimensions": "22x14x11 cm",
+      "shelf_life": "274 days",
+      "calories": "568 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922679Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0056",
+    "name": "NatureJoy Sweet Cookies",
+    "description": "NatureJoy Sweet Cookies with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 24.08,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 200,
+      "reserved": 36
+    },
+    "sku": "SKU-00056",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0056.jpg",
+        "alt": "NatureJoy Sweet Cookies"
+      }
+    ],
+    "specifications": {
+      "weight": "375g",
+      "dimensions": "28x13x14 cm",
+      "shelf_life": "171 days",
+      "calories": "591 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922690Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0057",
+    "name": "UrbanTaste Tropical Smoothie",
+    "description": "UrbanTaste Tropical Smoothie with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.2,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 139,
+      "reserved": 29
+    },
+    "sku": "SKU-00057",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0057.jpg",
+        "alt": "UrbanTaste Tropical Smoothie"
+      }
+    ],
+    "specifications": {
+      "weight": "81g",
+      "dimensions": "6x7x8 cm",
+      "shelf_life": "352 days",
+      "calories": "571 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922697Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0058",
+    "name": "FreshField Farm Loaf",
+    "description": "FreshField Farm Loaf with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 11.12,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 67,
+      "reserved": 38
+    },
+    "sku": "SKU-00058",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0058.jpg",
+        "alt": "FreshField Farm Loaf"
+      }
+    ],
+    "specifications": {
+      "weight": "378g",
+      "dimensions": "15x27x3 cm",
+      "shelf_life": "341 days",
+      "calories": "294 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922704Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0059",
+    "name": "DreamBake Cocoa Bar",
+    "description": "DreamBake Cocoa Bar with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 18.53,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 432,
+      "reserved": 7
+    },
+    "sku": "SKU-00059",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0059.jpg",
+        "alt": "DreamBake Cocoa Bar"
+      }
+    ],
+    "specifications": {
+      "weight": "121g",
+      "dimensions": "17x15x14 cm",
+      "shelf_life": "40 days",
+      "calories": "726 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922711Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0060",
+    "name": "Alpine Breeze Yogurt",
+    "description": "Alpine Breeze Yogurt with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.84,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 75,
+      "reserved": 38
+    },
+    "sku": "SKU-00060",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0060.jpg",
+        "alt": "Alpine Breeze Yogurt"
+      }
+    ],
+    "specifications": {
+      "weight": "343g",
+      "dimensions": "18x26x6 cm",
+      "shelf_life": "265 days",
+      "calories": "132 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922717Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0061",
+    "name": "Golden Crunch Cereal",
+    "description": "Golden Crunch Cereal with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 17.65,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 304,
+      "reserved": 11
+    },
+    "sku": "SKU-00061",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0061.jpg",
+        "alt": "Golden Crunch Cereal"
+      }
+    ],
+    "specifications": {
+      "weight": "890g",
+      "dimensions": "28x24x14 cm",
+      "shelf_life": "307 days",
+      "calories": "202 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922725Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0062",
+    "name": "BlueBerryCo Dream Muffin",
+    "description": "BlueBerryCo Dream Muffin with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 22.05,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 236,
+      "reserved": 47
+    },
+    "sku": "SKU-00062",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0062.jpg",
+        "alt": "BlueBerryCo Dream Muffin"
+      }
+    ],
+    "specifications": {
+      "weight": "873g",
+      "dimensions": "10x18x6 cm",
+      "shelf_life": "131 days",
+      "calories": "578 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922732Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0063",
+    "name": "Oceanix Salt Chips",
+    "description": "Oceanix Salt Chips with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 9.83,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 195,
+      "reserved": 18
+    },
+    "sku": "SKU-00063",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0063.jpg",
+        "alt": "Oceanix Salt Chips"
+      }
+    ],
+    "specifications": {
+      "weight": "916g",
+      "dimensions": "13x22x8 cm",
+      "shelf_life": "308 days",
+      "calories": "604 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922740Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0064",
+    "name": "SunnyFoods Valley Juice",
+    "description": "SunnyFoods Valley Juice with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 7.62,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 260,
+      "reserved": 20
+    },
+    "sku": "SKU-00064",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0064.jpg",
+        "alt": "SunnyFoods Valley Juice"
+      }
+    ],
+    "specifications": {
+      "weight": "540g",
+      "dimensions": "11x11x13 cm",
+      "shelf_life": "184 days",
+      "calories": "307 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922747Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0065",
+    "name": "FarmHouse Ice Cream",
+    "description": "FarmHouse Ice Cream with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.36,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 365,
+      "reserved": 24
+    },
+    "sku": "SKU-00065",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0065.jpg",
+        "alt": "FarmHouse Ice Cream"
+      }
+    ],
+    "specifications": {
+      "weight": "968g",
+      "dimensions": "30x10x9 cm",
+      "shelf_life": "55 days",
+      "calories": "776 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922753Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0066",
+    "name": "NatureJoy Maple Syrup",
+    "description": "NatureJoy Maple Syrup with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 2.58,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 329,
+      "reserved": 16
+    },
+    "sku": "SKU-00066",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0066.jpg",
+        "alt": "NatureJoy Maple Syrup"
+      }
+    ],
+    "specifications": {
+      "weight": "597g",
+      "dimensions": "13x13x8 cm",
+      "shelf_life": "16 days",
+      "calories": "183 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922761Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0067",
+    "name": "UrbanTaste Spice Sauce",
+    "description": "UrbanTaste Spice Sauce with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 22.0,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 496,
+      "reserved": 23
+    },
+    "sku": "SKU-00067",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0067.jpg",
+        "alt": "UrbanTaste Spice Sauce"
+      }
+    ],
+    "specifications": {
+      "weight": "131g",
+      "dimensions": "19x7x3 cm",
+      "shelf_life": "221 days",
+      "calories": "799 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922769Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0068",
+    "name": "FreshField Cocoa Spread",
+    "description": "FreshField Cocoa Spread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.18,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 328,
+      "reserved": 26
+    },
+    "sku": "SKU-00068",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0068.jpg",
+        "alt": "FreshField Cocoa Spread"
+      }
+    ],
+    "specifications": {
+      "weight": "614g",
+      "dimensions": "21x22x7 cm",
+      "shelf_life": "42 days",
+      "calories": "426 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922775Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0069",
+    "name": "DreamBake Spark Soda",
+    "description": "DreamBake Spark Soda with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.56,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 323,
+      "reserved": 14
+    },
+    "sku": "SKU-00069",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0069.jpg",
+        "alt": "DreamBake Spark Soda"
+      }
+    ],
+    "specifications": {
+      "weight": "396g",
+      "dimensions": "22x13x12 cm",
+      "shelf_life": "12 days",
+      "calories": "747 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922783Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0070",
+    "name": "Alpine Grain Bread",
+    "description": "Alpine Grain Bread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.12,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 403,
+      "reserved": 4
+    },
+    "sku": "SKU-00070",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0070.jpg",
+        "alt": "Alpine Grain Bread"
+      }
+    ],
+    "specifications": {
+      "weight": "927g",
+      "dimensions": "11x6x5 cm",
+      "shelf_life": "57 days",
+      "calories": "495 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922793Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0071",
+    "name": "Golden Glow Tea",
+    "description": "Golden Glow Tea with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 21.41,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 317,
+      "reserved": 32
+    },
+    "sku": "SKU-00071",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0071.jpg",
+        "alt": "Golden Glow Tea"
+      }
+    ],
+    "specifications": {
+      "weight": "138g",
+      "dimensions": "15x23x4 cm",
+      "shelf_life": "148 days",
+      "calories": "232 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922801Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0072",
+    "name": "BlueBerryCo Berry Jam",
+    "description": "BlueBerryCo Berry Jam with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.08,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 10,
+      "reserved": 3
+    },
+    "sku": "SKU-00072",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0072.jpg",
+        "alt": "BlueBerryCo Berry Jam"
+      }
+    ],
+    "specifications": {
+      "weight": "242g",
+      "dimensions": "19x21x2 cm",
+      "shelf_life": "31 days",
+      "calories": "117 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922808Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0073",
+    "name": "Oceanix Spring Water",
+    "description": "Oceanix Spring Water with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 7.66,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 175,
+      "reserved": 28
+    },
+    "sku": "SKU-00073",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0073.jpg",
+        "alt": "Oceanix Spring Water"
+      }
+    ],
+    "specifications": {
+      "weight": "934g",
+      "dimensions": "19x30x14 cm",
+      "shelf_life": "97 days",
+      "calories": "650 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922815Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0074",
+    "name": "SunnyFoods Honey Granola",
+    "description": "SunnyFoods Honey Granola with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.04,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 183,
+      "reserved": 46
+    },
+    "sku": "SKU-00074",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0074.jpg",
+        "alt": "SunnyFoods Honey Granola"
+      }
+    ],
+    "specifications": {
+      "weight": "992g",
+      "dimensions": "29x6x6 cm",
+      "shelf_life": "347 days",
+      "calories": "715 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922822Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0075",
+    "name": "FarmHouse Roast Coffee",
+    "description": "FarmHouse Roast Coffee with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 10.26,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 398,
+      "reserved": 6
+    },
+    "sku": "SKU-00075",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0075.jpg",
+        "alt": "FarmHouse Roast Coffee"
+      }
+    ],
+    "specifications": {
+      "weight": "935g",
+      "dimensions": "20x13x14 cm",
+      "shelf_life": "49 days",
+      "calories": "694 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922829Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0076",
+    "name": "NatureJoy Sweet Cookies",
+    "description": "NatureJoy Sweet Cookies with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 11.37,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 468,
+      "reserved": 16
+    },
+    "sku": "SKU-00076",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0076.jpg",
+        "alt": "NatureJoy Sweet Cookies"
+      }
+    ],
+    "specifications": {
+      "weight": "262g",
+      "dimensions": "24x5x13 cm",
+      "shelf_life": "104 days",
+      "calories": "567 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922836Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0077",
+    "name": "UrbanTaste Tropical Smoothie",
+    "description": "UrbanTaste Tropical Smoothie with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 7.14,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 137,
+      "reserved": 50
+    },
+    "sku": "SKU-00077",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0077.jpg",
+        "alt": "UrbanTaste Tropical Smoothie"
+      }
+    ],
+    "specifications": {
+      "weight": "799g",
+      "dimensions": "16x25x10 cm",
+      "shelf_life": "107 days",
+      "calories": "554 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922843Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0078",
+    "name": "FreshField Farm Loaf",
+    "description": "FreshField Farm Loaf with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 17.95,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 173,
+      "reserved": 44
+    },
+    "sku": "SKU-00078",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0078.jpg",
+        "alt": "FreshField Farm Loaf"
+      }
+    ],
+    "specifications": {
+      "weight": "895g",
+      "dimensions": "17x26x5 cm",
+      "shelf_life": "154 days",
+      "calories": "181 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922849Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0079",
+    "name": "DreamBake Cocoa Bar",
+    "description": "DreamBake Cocoa Bar with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 10.29,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 142,
+      "reserved": 28
+    },
+    "sku": "SKU-00079",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0079.jpg",
+        "alt": "DreamBake Cocoa Bar"
+      }
+    ],
+    "specifications": {
+      "weight": "737g",
+      "dimensions": "19x11x8 cm",
+      "shelf_life": "276 days",
+      "calories": "135 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922856Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0080",
+    "name": "Alpine Breeze Yogurt",
+    "description": "Alpine Breeze Yogurt with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 14.6,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 82,
+      "reserved": 47
+    },
+    "sku": "SKU-00080",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0080.jpg",
+        "alt": "Alpine Breeze Yogurt"
+      }
+    ],
+    "specifications": {
+      "weight": "62g",
+      "dimensions": "9x14x2 cm",
+      "shelf_life": "350 days",
+      "calories": "222 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922863Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0081",
+    "name": "Golden Crunch Cereal",
+    "description": "Golden Crunch Cereal with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 22.65,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 205,
+      "reserved": 43
+    },
+    "sku": "SKU-00081",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0081.jpg",
+        "alt": "Golden Crunch Cereal"
+      }
+    ],
+    "specifications": {
+      "weight": "632g",
+      "dimensions": "6x28x15 cm",
+      "shelf_life": "208 days",
+      "calories": "304 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922871Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0082",
+    "name": "BlueBerryCo Dream Muffin",
+    "description": "BlueBerryCo Dream Muffin with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 9.75,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 328,
+      "reserved": 50
+    },
+    "sku": "SKU-00082",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0082.jpg",
+        "alt": "BlueBerryCo Dream Muffin"
+      }
+    ],
+    "specifications": {
+      "weight": "328g",
+      "dimensions": "10x19x6 cm",
+      "shelf_life": "261 days",
+      "calories": "719 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922877Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0083",
+    "name": "Oceanix Salt Chips",
+    "description": "Oceanix Salt Chips with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 18.44,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 500,
+      "reserved": 17
+    },
+    "sku": "SKU-00083",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0083.jpg",
+        "alt": "Oceanix Salt Chips"
+      }
+    ],
+    "specifications": {
+      "weight": "530g",
+      "dimensions": "15x24x9 cm",
+      "shelf_life": "114 days",
+      "calories": "204 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922884Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0084",
+    "name": "SunnyFoods Valley Juice",
+    "description": "SunnyFoods Valley Juice with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 9.15,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 415,
+      "reserved": 50
+    },
+    "sku": "SKU-00084",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0084.jpg",
+        "alt": "SunnyFoods Valley Juice"
+      }
+    ],
+    "specifications": {
+      "weight": "100g",
+      "dimensions": "23x19x6 cm",
+      "shelf_life": "199 days",
+      "calories": "701 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922891Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0085",
+    "name": "FarmHouse Ice Cream",
+    "description": "FarmHouse Ice Cream with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 22.62,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 271,
+      "reserved": 9
+    },
+    "sku": "SKU-00085",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0085.jpg",
+        "alt": "FarmHouse Ice Cream"
+      }
+    ],
+    "specifications": {
+      "weight": "232g",
+      "dimensions": "6x23x10 cm",
+      "shelf_life": "266 days",
+      "calories": "114 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922898Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0086",
+    "name": "NatureJoy Maple Syrup",
+    "description": "NatureJoy Maple Syrup with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.44,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 434,
+      "reserved": 7
+    },
+    "sku": "SKU-00086",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0086.jpg",
+        "alt": "NatureJoy Maple Syrup"
+      }
+    ],
+    "specifications": {
+      "weight": "426g",
+      "dimensions": "18x5x7 cm",
+      "shelf_life": "306 days",
+      "calories": "373 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922905Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0087",
+    "name": "UrbanTaste Spice Sauce",
+    "description": "UrbanTaste Spice Sauce with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 13.89,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 388,
+      "reserved": 10
+    },
+    "sku": "SKU-00087",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0087.jpg",
+        "alt": "UrbanTaste Spice Sauce"
+      }
+    ],
+    "specifications": {
+      "weight": "347g",
+      "dimensions": "10x6x4 cm",
+      "shelf_life": "62 days",
+      "calories": "521 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922912Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0088",
+    "name": "FreshField Cocoa Spread",
+    "description": "FreshField Cocoa Spread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.99,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 90,
+      "reserved": 40
+    },
+    "sku": "SKU-00088",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0088.jpg",
+        "alt": "FreshField Cocoa Spread"
+      }
+    ],
+    "specifications": {
+      "weight": "791g",
+      "dimensions": "5x16x2 cm",
+      "shelf_life": "300 days",
+      "calories": "175 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922918Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0089",
+    "name": "DreamBake Spark Soda",
+    "description": "DreamBake Spark Soda with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.97,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 145,
+      "reserved": 37
+    },
+    "sku": "SKU-00089",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0089.jpg",
+        "alt": "DreamBake Spark Soda"
+      }
+    ],
+    "specifications": {
+      "weight": "206g",
+      "dimensions": "10x29x6 cm",
+      "shelf_life": "155 days",
+      "calories": "309 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922925Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0090",
+    "name": "Alpine Grain Bread",
+    "description": "Alpine Grain Bread with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 16.7,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 430,
+      "reserved": 43
+    },
+    "sku": "SKU-00090",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0090.jpg",
+        "alt": "Alpine Grain Bread"
+      }
+    ],
+    "specifications": {
+      "weight": "227g",
+      "dimensions": "29x18x6 cm",
+      "shelf_life": "79 days",
+      "calories": "321 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922933Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0091",
+    "name": "Golden Glow Tea",
+    "description": "Golden Glow Tea with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.8,
+      "currency": "USD"
+    },
+    "category": "Breakfast",
+    "brand": "Golden",
+    "stock": {
+      "available": 460,
+      "reserved": 20
+    },
+    "sku": "SKU-00091",
+    "tags": [
+      "breakfast",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0091.jpg",
+        "alt": "Golden Glow Tea"
+      }
+    ],
+    "specifications": {
+      "weight": "369g",
+      "dimensions": "29x15x10 cm",
+      "shelf_life": "7 days",
+      "calories": "714 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922941Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0092",
+    "name": "BlueBerryCo Berry Jam",
+    "description": "BlueBerryCo Berry Jam with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 24.17,
+      "currency": "USD"
+    },
+    "category": "Bakery",
+    "brand": "BlueBerryCo",
+    "stock": {
+      "available": 470,
+      "reserved": 48
+    },
+    "sku": "SKU-00092",
+    "tags": [
+      "bakery",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0092.jpg",
+        "alt": "BlueBerryCo Berry Jam"
+      }
+    ],
+    "specifications": {
+      "weight": "327g",
+      "dimensions": "13x9x6 cm",
+      "shelf_life": "336 days",
+      "calories": "67 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922947Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0093",
+    "name": "Oceanix Spring Water",
+    "description": "Oceanix Spring Water with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.46,
+      "currency": "USD"
+    },
+    "category": "Snacks",
+    "brand": "Oceanix",
+    "stock": {
+      "available": 65,
+      "reserved": 21
+    },
+    "sku": "SKU-00093",
+    "tags": [
+      "snacks",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0093.jpg",
+        "alt": "Oceanix Spring Water"
+      }
+    ],
+    "specifications": {
+      "weight": "717g",
+      "dimensions": "6x22x13 cm",
+      "shelf_life": "274 days",
+      "calories": "538 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922954Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0094",
+    "name": "SunnyFoods Honey Granola",
+    "description": "SunnyFoods Honey Granola with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.85,
+      "currency": "USD"
+    },
+    "category": "Beverages",
+    "brand": "SunnyFoods",
+    "stock": {
+      "available": 315,
+      "reserved": 23
+    },
+    "sku": "SKU-00094",
+    "tags": [
+      "beverages",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0094.jpg",
+        "alt": "SunnyFoods Honey Granola"
+      }
+    ],
+    "specifications": {
+      "weight": "385g",
+      "dimensions": "26x28x12 cm",
+      "shelf_life": "314 days",
+      "calories": "219 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922961Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0095",
+    "name": "FarmHouse Roast Coffee",
+    "description": "FarmHouse Roast Coffee with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 25.0,
+      "currency": "USD"
+    },
+    "category": "Frozen",
+    "brand": "FarmHouse",
+    "stock": {
+      "available": 295,
+      "reserved": 26
+    },
+    "sku": "SKU-00095",
+    "tags": [
+      "frozen",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0095.jpg",
+        "alt": "FarmHouse Roast Coffee"
+      }
+    ],
+    "specifications": {
+      "weight": "808g",
+      "dimensions": "15x11x7 cm",
+      "shelf_life": "190 days",
+      "calories": "686 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922968Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0096",
+    "name": "NatureJoy Sweet Cookies",
+    "description": "NatureJoy Sweet Cookies with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.44,
+      "currency": "USD"
+    },
+    "category": "Condiments",
+    "brand": "NatureJoy",
+    "stock": {
+      "available": 372,
+      "reserved": 48
+    },
+    "sku": "SKU-00096",
+    "tags": [
+      "condiments",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0096.jpg",
+        "alt": "NatureJoy Sweet Cookies"
+      }
+    ],
+    "specifications": {
+      "weight": "52g",
+      "dimensions": "28x13x5 cm",
+      "shelf_life": "326 days",
+      "calories": "773 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922975Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0097",
+    "name": "UrbanTaste Tropical Smoothie",
+    "description": "UrbanTaste Tropical Smoothie with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 6.81,
+      "currency": "USD"
+    },
+    "category": "Produce",
+    "brand": "UrbanTaste",
+    "stock": {
+      "available": 263,
+      "reserved": 48
+    },
+    "sku": "SKU-00097",
+    "tags": [
+      "produce",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0097.jpg",
+        "alt": "UrbanTaste Tropical Smoothie"
+      }
+    ],
+    "specifications": {
+      "weight": "734g",
+      "dimensions": "6x21x10 cm",
+      "shelf_life": "340 days",
+      "calories": "412 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922981Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0098",
+    "name": "FreshField Farm Loaf",
+    "description": "FreshField Farm Loaf with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 11.95,
+      "currency": "USD"
+    },
+    "category": "Candy",
+    "brand": "FreshField",
+    "stock": {
+      "available": 383,
+      "reserved": 21
+    },
+    "sku": "SKU-00098",
+    "tags": [
+      "candy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0098.jpg",
+        "alt": "FreshField Farm Loaf"
+      }
+    ],
+    "specifications": {
+      "weight": "482g",
+      "dimensions": "15x8x2 cm",
+      "shelf_life": "133 days",
+      "calories": "418 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.922988Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0099",
+    "name": "DreamBake Cocoa Bar",
+    "description": "DreamBake Cocoa Bar with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 5.48,
+      "currency": "USD"
+    },
+    "category": "Cereals",
+    "brand": "DreamBake",
+    "stock": {
+      "available": 199,
+      "reserved": 19
+    },
+    "sku": "SKU-00099",
+    "tags": [
+      "cereals",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0099.jpg",
+        "alt": "DreamBake Cocoa Bar"
+      }
+    ],
+    "specifications": {
+      "weight": "260g",
+      "dimensions": "6x24x7 cm",
+      "shelf_life": "17 days",
+      "calories": "316 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.923001Z",
+    "index": "products",
+    "store_id": "store_001"
+  },
+  {
+    "product_id": "prod_0100",
+    "name": "Alpine Breeze Yogurt",
+    "description": "Alpine Breeze Yogurt with high quality ingredients and rich flavor.",
+    "price": {
+      "amount": 12.42,
+      "currency": "USD"
+    },
+    "category": "Dairy",
+    "brand": "Alpine",
+    "stock": {
+      "available": 147,
+      "reserved": 40
+    },
+    "sku": "SKU-00100",
+    "tags": [
+      "dairy",
+      "product",
+      "food"
+    ],
+    "images": [
+      {
+        "url": "https://example.com/images/prod_0100.jpg",
+        "alt": "Alpine Breeze Yogurt"
+      }
+    ],
+    "specifications": {
+      "weight": "638g",
+      "dimensions": "10x6x9 cm",
+      "shelf_life": "113 days",
+      "calories": "711 kcal"
+    },
+    "created_at": "2025-01-01T10:00:00Z",
+    "updated_at": "2026-06-27T07:19:29.923008Z",
+    "index": "products",
+    "store_id": "store_001"
+  }
+]
